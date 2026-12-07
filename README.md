@@ -30,7 +30,6 @@ Senior Backend Software Engineer with 5+ years of experience architecting high-t
 ### 🌐 Open Source Contributions
 
 * **[GoogleCloudPlatform/spring-cloud-gcp](https://github.com/GoogleCloudPlatform/spring-cloud-gcp/pull/1782)** (`PR #1782`) — Contributed to Spring Framework integrations for Google Cloud services.
-* **[duckduckgo/Android](https://github.com/duckduckgo/Android/pull/664)** (`PR #664`) — Delivered production contributions to DuckDuckGo’s privacy-first mobile client.
 * **[openmrs/openmrs-contrib-android-client](https://github.com/openmrs/openmrs-contrib-android-client)** ([`PR #586`](https://github.com/openmrs/openmrs-contrib-android-client/pull/586), [`PR #606`](https://github.com/openmrs/openmrs-contrib-android-client/pull/606)) — Improved reliability and stability for the open-source medical record platform.
 
 ---
